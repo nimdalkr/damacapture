@@ -18,7 +18,9 @@ Windows 10 1809 이상, x64
 
 ## 다운로드
 
-https://fiveovertwo.xyz/ko/products#dama
+[최신 GitHub 릴리스](https://github.com/nimdalkr/damacapture/releases/latest)의 Assets에서 `DamaCapture-버전-win-x64.zip`을 받으세요. 압축을 푼 뒤 `DamaCapture.exe`를 실행하면 됩니다. 변경 내역과 ZIP의 SHA-256은 릴리스 노트에 있습니다.
+
+[Five Over Two 제품 페이지](https://fiveovertwo.xyz/ko/products#dama)에서도 내려받을 수 있습니다.
 
 ## 빌드
 
